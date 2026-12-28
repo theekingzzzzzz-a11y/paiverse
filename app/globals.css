@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root { --cream:#f7f3eb; --ink:#302522; --wine:#641f32; --rose:#a13d55; --sand:#ede5d9; --muted:#75655d; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--cream); color:var(--ink); font-family:Arial, Helvetica, sans-serif; }
+a { text-decoration:none; }
+::selection { background:#641f32; color:#fff; }
+.container { width:min(1180px, calc(100% - 40px)); margin-inline:auto; }
+.display { font-family:Georgia, 'Times New Roman', serif; }
+.grid-paper { background-image:linear-gradient(rgba(100,31,50,.055) 1px, transparent 1px),linear-gradient(90deg, rgba(100,31,50,.055) 1px, transparent 1px); background-size:28px 28px; }
